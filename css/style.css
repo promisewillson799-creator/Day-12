@@ -1,0 +1,43 @@
+body {
+    font-family: Bellefair, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #230101d1;
+    background-color: rgb(218, 218, 204)
+}
+
+
+
+
+
+#main-title {
+    background-color: greenyellow;
+    padding: 20px;
+    font-family: poppins, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+
+}
+
+
+
+h1,
+h2,
+h3 {
+    color: black
+}
+
+card {
+    background-color: brown
+}
+
+nav a {
+
+    color: darkgreen;
+
+
+}
+
+th {
+    background-color: lightblue
+}
